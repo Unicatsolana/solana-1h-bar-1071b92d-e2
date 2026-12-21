@@ -11,3 +11,9 @@ basket covers the 8-trade guardrail in a flat window.
 
 Causal only: every decision uses bars already seen. No schedule, no
 lookahead, deterministic.
+
+[![make.fun · u-bryanphan-solana-1h-bar-paper-1071b92d](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-1071b92d)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/Unicatsolana/solana-1h-bar-1071b92d-e2/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-1071b92d)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-1071b92d/Unicatsolana/solana-1h-bar-1071b92d-e2/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-1071b92d)
+
+Bounty: https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-1071b92d
